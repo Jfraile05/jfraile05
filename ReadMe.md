@@ -1,6 +1,7 @@
 # 💫 About Me
 
 Senior at FSU pursuing a B.S. in Computer Science, focused on network engineering, systems administration, and the infrastructure behind production AI. As a Founding Engineer at Drafted Labs, I build LLM evaluation pipelines that stress-test frontier models. I research applied AI and manage network infrastructure as a dual intern at FSU ITS, and keep 300+ Linux and Windows nodes running as an Undergraduate Systems Administrator at FSU CS. On campus I lead cloud education as an AWS Student Builder Campus Leader, serve as VP of Administration for ColorStack FSU and Outreach and Marketing Chair for ACM FSU, and teach as an Ignite Fellow with Teach For America. Always glad to connect.
+
 ---
 
 # 🌐 Connect With Me
