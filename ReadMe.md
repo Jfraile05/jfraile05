@@ -24,9 +24,7 @@ Senior at FSU pursuing a B.S. in Computer Science, focused on network engineerin
 ![API Gateway](https://img.shields.io/badge/API%20Gateway-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![IAM](https://img.shields.io/badge/IAM-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![VPC](https://img.shields.io/badge/VPC-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![AWS SAM](https://img.shields.io/badge/AWS%20SAM-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Amazon Rekognition](https://img.shields.io/badge/Rekognition-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
 
 ## AI / ML
 ![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
